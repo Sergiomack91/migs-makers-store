@@ -52,7 +52,6 @@ export const products: Product[] = [
     slug: 'figuras-personalizadas-chibi',
     name: 'Figuras personalizadas estilo chibi',
     category: 'Personalizados',
-    isPopular: true,
     material: 'PLA',
     description: `Originales figuras personalizadas de estilo chibi que aportarán un toque único, entrañable y lleno de personalidad a tu hogar. Ideales para decorar una estantería, un escritorio o para sorprender con un regalo inolvidable en aniversarios, cumpleaños, bodas o cualquier ocasión especial.
 
@@ -72,23 +71,19 @@ Su diseño totalmente a medida te permite elegir el texto, la fecha y la combina
   },
   {
     id: 2,
-    slug: 'figura-personalizada-soldado',
-    name: 'Figura personalizada de militar',
+    slug: 'figura-personalizada-pintada',
+    name: 'Figura personalizada pintada',
     category: 'Personalizados',
+    isPopular: true,
     material: 'PLA',
-    description:
-      'Figura personalizada impresa en 3D según tus indicaciones. Consulta las opciones de personalización.',
+    description: `Convierte a una persona, una afición o una profesión en una figura personalizada pintada, creada especialmente para ti. Es una idea original para regalar o para conservar un recuerdo único de alguien especial.
+
+Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detalles como la ropa, los complementos y la pose. Después la pintamos a mano para dar vida al resultado. Cuéntanos qué persona o temática quieres representar y te ayudaremos a preparar tu diseño.`,
     image: '/images/productos/personalizados/soldado.png',
-  },
-  {
-    id: 1,
-    slug: 'figura-personalizada-futbolista',
-    name: 'Figura personalizada de futbolista',
-    category: 'Personalizados',
-    material: 'PLA',
-    description:
-      'Figura personalizada impresa en 3D según la persona o el diseño que nos indiques. Consulta las opciones de personalización.',
-    image: '/images/productos/personalizados/futbolista.png',
+    images: [
+      '/images/productos/personalizados/soldado.png',
+      '/images/productos/personalizados/futbolista.png',
+    ],
   },
   {
     id: 3,
