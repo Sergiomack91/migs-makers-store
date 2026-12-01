@@ -74,7 +74,8 @@ const { instagramUrl, whatsappUrl } = useStorefrontContact()
                   :src="product.image"
                   :alt="product.name"
                   loading="lazy"
-                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  class="h-full w-full transition-transform duration-500 group-hover:scale-105"
+                  :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'"
                 >
                 <span class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-xs font-medium text-migs-logo backdrop-blur">
                   {{ product.category }}

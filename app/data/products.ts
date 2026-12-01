@@ -43,6 +43,7 @@ export interface Product {
   modelDefaultColor?: string
   image?: string
   images?: string[]
+  imageFit?: 'cover' | 'contain'
 }
 
 export const products: Product[] = [
@@ -459,5 +460,6 @@ Medidas:
       '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
       '/images/productos/navidad/belen-completo-decorado.jpg',
     ],
+    imageFit: 'contain',
   },
 ]

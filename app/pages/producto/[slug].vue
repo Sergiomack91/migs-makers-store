@@ -69,7 +69,7 @@ useSeoMeta({
           :alt="product.name"
         />
         <div v-show="previewMode === 'photo' || !product.model3d" class="relative flex aspect-[4/5] w-full items-center justify-center overflow-hidden rounded-2xl bg-migs-bg">
-          <img v-if="selectedProductImage" :src="selectedProductImage" :alt="product.name" class="h-full w-full object-cover object-center">
+          <img v-if="selectedProductImage" :src="selectedProductImage" :alt="product.name" class="h-full w-full object-center" :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'">
           <div v-else class="flex flex-col items-center gap-3 text-migs-text">
             <svg class="h-16 w-16 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">
               <path d="M8 16.5 24 8l16 8.5v16L24 41 8 32.5v-16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
@@ -89,7 +89,7 @@ useSeoMeta({
             :aria-pressed="selectedProductImage === image"
             @click="selectedProductImage = image"
           >
-            <img :src="image" :alt="`${product.name}, imagen ${index + 1}`" class="h-full w-full object-cover" />
+            <img :src="image" :alt="`${product.name}, imagen ${index + 1}`" class="h-full w-full" :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'" />
           </button>
         </div>
       </div>
