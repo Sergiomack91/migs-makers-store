@@ -47,6 +47,28 @@ export interface Product {
 
 export const products: Product[] = [
   {
+    id: 23,
+    slug: 'figuras-personalizadas-chibi',
+    name: 'Figuras personalizadas estilo chibi',
+    category: 'Personalizados',
+    material: 'PLA',
+    description: `Originales figuras personalizadas de estilo chibi que aportarán un toque único, entrañable y lleno de personalidad a tu hogar. Ideales para decorar una estantería, un escritorio o para sorprender con un regalo inolvidable en aniversarios, cumpleaños, bodas o cualquier ocasión especial.
+
+Su diseño totalmente a medida permite recrear a parejas, familias e incluso a tus mascotas con un gran nivel de detalle en el peinado, la ropa, las expresiones y el pelaje. Su elegante acabado en color blanco las convierte en una pieza decorativa minimalista perfecta para lucir tal cual, o en el lienzo ideal si te apetece pintarlas y darles tu propio toque de color.`,
+    image: '/images/productos/personalizados/figuras-personalizadas-chibi.png',
+  },
+  {
+    id: 27,
+    slug: 'letrero-personalizable-relieve',
+    name: 'Letrero personalizable con texto en relieve',
+    category: 'Personalizados',
+    material: 'PLA',
+    description: `Original letrero personalizable con relieve que aportará un toque divertido, único y lleno de personalidad a cualquier espacio. Ideal para decorar un escritorio, una estantería o para sorprender con un regalo inolvidable en jubilaciones, cumpleaños, aniversarios o cualquier fecha especial.
+
+Su diseño totalmente a medida te permite elegir el texto, la fecha y la combinación de colores que prefieras para conmemorar ese momento tan importante. Cuenta con letras en relieve y un elegante borde con esquinas biseladas que le dan un acabado moderno, llamativo y de gran legibilidad, perfecto para lucir sobre cualquier superficie.`,
+    image: '/images/productos/personalizados/letrero-personalizable-relieve.png',
+  },
+  {
     id: 2,
     slug: 'figura-personalizada-soldado',
     name: 'Figura personalizada de militar',
@@ -327,6 +349,31 @@ Medidas:
     image: '/images/productos/juegos-de-mesa/inserto-organizador-nijar.webp',
   },
   {
+    id: 24,
+    slug: 'inserto-organizador-eternal-decks',
+    name: 'Inserto organizador para Eternal Decks',
+    category: 'Juegos de mesa',
+    material: 'PLA',
+    description: `Práctico inserto organizador para el juego de mesa Eternal Decks en un atractivo tono lila que aportará orden, comodidad y un toque de color a todas tus partidas. Ideal para mantener cada mazo y componente perfectamente protegido, agilizar la preparación en mesa o para hacer un regalo muy útil a cualquier aficionado a los juegos de mesa.
+
+Su cuidado diseño modular aprovecha al máximo el interior de la caja con compartimentos independientes para clasificar los distintos mazos, un espacio central alargado para guardar los accesorios o tapetes y bandejas específicas para las cartas de mayor tamaño. Además, incorpora prácticas muescas en los bordes para coger las cartas con total facilidad sin dañarlas, permitiéndote empezar a jugar al instante y recoger todo en cuestión de segundos.
+
+Medidas:
+- Diseñado a medida para encajar perfectamente en la caja original del juego Eternal Decks.`,
+    image: '/images/productos/juegos-de-mesa/inserto-organizador-eternal-decks.png',
+  },
+  {
+    id: 25,
+    slug: 'juego-de-mesa-sabacc',
+    name: 'Juego de mesa Sabacc completo',
+    category: 'Juegos de mesa',
+    material: 'PLA',
+    description: `Espectacular juego de mesa completo de Sabacc que aportará emoción, estrategia y un toque galáctico a tus tardes de juegos. Ideal para disfrutar de partidas épicas con amigos y familia o para sorprender con un regalo inolvidable a cualquier amante de los juegos de mesa y la ciencia ficción.
+
+Su cuidado diseño incluye todos los componentes con un nivel de detalle increíble para sumergirte de lleno en la partida: cartas hexagonales en tonos rojo, blanco, naranja y negro, dados, fichas rectangulares en acabado plateado y fichas circulares de apuesta en tonos naranja y metalizado. Un set resistente, original y con relieve, perfecto para llevar la auténtica experiencia del juego directamente a tu mesa.`,
+    image: '/images/productos/juegos-de-mesa/sabacc-completo.png',
+  },
+  {
     id: 19,
     slug: 'portavelas-corazon-acanalado',
     name: 'Portavelas corazón acanalado',
@@ -390,5 +437,27 @@ Medidas:
     image: '/images/productos/navidad/portal-belen-columnas-trenzadas.png',
     model3d: '/models/portal-belen-columnas-trenzadas.glb',
     modelDefaultColor: '#DDCCA7',
+  },
+  {
+    id: 26,
+    slug: 'belen-completo-tonos-naturales',
+    name: 'Belén completo en tonos naturales',
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Elegante set de belén completo en tonos naturales que aportará calidez, paz y un ambiente muy especial a tu hogar durante la Navidad. Ideal para presidir una mesa, una consola o el recibidor, o para sorprender con un regalo inolvidable y atemporal.
+
+Su cuidado diseño minimalista de líneas fluidas y envolventes reinventa la tradición con un estilo contemporáneo que encaja en cualquier decoración. El conjunto incluye el portal de columnas trenzadas, la Sagrada Familia, los tres Reyes Magos, el buey y la mula; al ser piezas independientes, podrás distribuirlas a tu gusto y combinarlas con musgo o elementos naturales para crear un rincón navideño único.
+
+Medidas:
+- Portal de belén: 20 × 26,3 × 17,7 cm
+- Sagrada Familia: 8,6 × 6,2 × 10 cm
+- Reyes Magos (3 figuras): 12 cm de alto cada una
+- Buey: 8,7 × 3,5 × 7 cm
+- Mula: 6,5 × 2,7 × 7 cm`,
+    image: '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
+    images: [
+      '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
+      '/images/productos/navidad/belen-completo-decorado.jpg',
+    ],
   },
 ]
