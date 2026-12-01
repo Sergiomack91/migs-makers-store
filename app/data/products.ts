@@ -52,6 +52,7 @@ export const products: Product[] = [
     slug: 'figuras-personalizadas-chibi',
     name: 'Figuras personalizadas estilo chibi',
     category: 'Personalizados',
+    isPopular: true,
     material: 'PLA',
     description: `Originales figuras personalizadas de estilo chibi que aportarán un toque único, entrañable y lleno de personalidad a tu hogar. Ideales para decorar una estantería, un escritorio o para sorprender con un regalo inolvidable en aniversarios, cumpleaños, bodas o cualquier ocasión especial.
 
@@ -126,7 +127,6 @@ Su diseño totalmente a medida te permite elegir el texto, la fecha y la combina
     slug: 'cascanueces-rojo',
     name: 'Cascanueces navideño rojo',
     category: 'Navidad',
-    isPopular: true,
     material: 'PLA',
     description: `Llamativo cascanueces navideño en un vibrante color rojo que aportará un toque moderno y un ambiente festivo a tu hogar. Ideal para decorar una estantería, el recibidor o para regalar.
 
@@ -172,7 +172,6 @@ Medidas: 8,6 × 6,2 × 10 cm.`,
     slug: 'conejo-decorativo-contenedor',
     name: 'Conejo decorativo con contenedor',
     category: 'Hogar',
-    isPopular: true,
     material: 'PLA',
     description: `Original figura decorativa con forma de conejo en tonos blanco y rojo que aportará un toque divertido y funcional a tu hogar. Ideal para decorar la habitación de los más pequeños, una estantería o como detalle sorpresa para regalar.
 
@@ -192,7 +191,6 @@ Medidas: 17,2 cm de alto.`,
     slug: 'pareja-buhos-decorativos',
     name: 'Pareja de búhos decorativos',
     category: 'Hogar',
-    isPopular: true,
     material: 'PLA',
     description: `Encantadora pareja de búhos decorativos en contraste blanco y negro que aportará un toque de sabiduría y elegancia a tu hogar. Ideal para decorar una estantería, un escritorio o para hacer un regalo muy original.
 
@@ -210,7 +208,6 @@ Medidas:
     slug: 'recipientes-hexagonales-magneticos',
     name: 'Recipientes hexagonales magnéticos',
     category: 'Juegos de mesa',
-    isPopular: true,
     material: 'PLA',
     formats: ['Unidad individual', 'Kit de 3 unidades', 'Kit de 6 unidades', 'Kit de 9 unidades'],
     description: `Prácticos recipientes hexagonales para recursos que aportarán orden y un toque de color a tus partidas de juegos de mesa. Ideales para mantener tus tokens, monedas o dados perfectamente organizados en la mesa o para hacer un regalo muy útil a cualquier aficionado.
@@ -299,6 +296,7 @@ Medidas:
     slug: 'posavasos-monstera-con-maceta',
     name: 'Posavasos Monstera con maceta',
     category: 'Hogar',
+    isPopular: true,
     material: 'PLA',
     description: `Original set de posavasos con forma de planta Monstera en tonos verde oliva y arena que aportará frescura, estilo y un toque natural a tu hogar. Ideal para decorar la mesa del salón, un escritorio o para sorprender con un regalo tan práctico como decorativo.
 
@@ -321,6 +319,7 @@ Medidas:
     slug: 'letras-personalizadas-con-nombre',
     name: 'Letras personalizadas con nombre',
     category: 'Letras personalizadas',
+    isPopular: true,
     material: 'PLA',
     description: `Encantadoras letras con nombre personalizadas que aportarán un toque único, divertido y lleno de personalidad a cualquier espacio. Ideales para decorar habitaciones infantiles, escritorios, estanterías o para sorprender con un regalo inolvidable en cumpleaños, nacimientos o cualquier ocasión especial.
 
@@ -444,6 +443,7 @@ Medidas:
     slug: 'belen-completo-tonos-naturales',
     name: 'Belén completo en tonos naturales',
     category: 'Navidad',
+    isPopular: true,
     material: 'PLA',
     description: `Elegante set de belén completo en tonos naturales que aportará calidez, paz y un ambiente muy especial a tu hogar durante la Navidad. Ideal para presidir una mesa, una consola o el recibidor, o para sorprender con un regalo inolvidable y atemporal.
 
