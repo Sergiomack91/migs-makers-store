@@ -6,7 +6,18 @@ const props = defineProps<{
 }>()
 const { emailUrl, formspreeFormId, socialLinks, whatsappUrl } = useStorefrontContact()
 const featuredProducts = products.filter((product) => product.isPopular)
-const latestProducts = [...products].sort((first, second) => second.id - first.id).slice(0, 4)
+const latestProducts = [
+  'belen-completo-tonos-naturales',
+  'letras-personalizadas-con-nombre',
+  'figuras-personalizadas-chibi',
+  'posavasos-monstera-con-maceta',
+].map((slug) => {
+  const product = products.find((item) => item.slug === slug)
+  if (!product) {
+    throw new Error(`Novedad no encontrada en el catálogo: ${slug}`)
+  }
+  return product
+})
 const homeSocialLinks = ['Instagram', 'TikTok', 'YouTube', 'Wallapop', 'Vinted']
   .flatMap((name) => {
     const social = socialLinks.find((item) => item.name === name)
