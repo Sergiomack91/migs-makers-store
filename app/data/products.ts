@@ -425,23 +425,34 @@ Medidas:
   },
   {
     id: 17,
-    slug: 'letras-personalizadas-con-nombre',
-    name: 'Letras personalizadas con nombre',
+    slug: 'letras-personalizadas-para-chicas',
+    name: 'Letras personalizadas para chicas',
     category: 'Letras personalizadas',
     isPopular: true,
     material: 'PLA',
-    description: `Encantadoras letras con nombre personalizadas que aportarán un toque único, divertido y lleno de personalidad a cualquier espacio. Ideales para decorar habitaciones infantiles, escritorios, estanterías o para sorprender con un regalo inolvidable en cumpleaños, nacimientos o cualquier ocasión especial.
+    description: `Encantadoras letras con nombre personalizadas con un diseño dulce y lleno de color, ideales para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños, nacimientos o cualquier ocasión.
 
-Su diseño totalmente a medida te permite elegir la inicial, el nombre, los colores y la temática que prefieras: desde estilos dulces con ositos, globos, nubes y estrellas hasta diseños inspirados en tus series o animes favoritos. Una pieza exclusiva y hecha con mucho mimo para reflejar los gustos de cada persona.
+Este diseño para chicas combina tonos rosas y blancos con detalles decorativos como ositos, globos, nubes y estrellas. Puedes personalizar la inicial, el nombre y los colores para crear una pieza única y hecha con mucho mimo.
 
 Medidas:
 - Letra grande: 20 × 20 × 2,5 cm
 - Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
     image: '/images/productos/personalizados/letras-personalizadas-dafne.png',
-    images: [
-      '/images/productos/personalizados/letras-personalizadas-dafne.png',
-      '/images/productos/personalizados/letras-personalizadas-anime.png',
-    ],
+  },
+  {
+    id: 34,
+    slug: 'letras-personalizadas-para-chicos',
+    name: 'Letras personalizadas para chicos',
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Originales letras con nombre personalizadas con un diseño inspirado en el anime, ideales para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños o cualquier ocasión.
+
+Este diseño para chicos combina tonos azules con detalles temáticos y una figura decorativa. Puedes personalizar la inicial, el nombre, los colores y la temática para crear una pieza única a tu gusto.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-anime.png',
   },
   {
     id: 18,
