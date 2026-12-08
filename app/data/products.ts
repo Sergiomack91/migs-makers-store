@@ -59,6 +59,29 @@ Su diseño totalmente a medida permite recrear a parejas, familias e incluso a t
     image: '/images/productos/personalizados/figuras-personalizadas-chibi.png',
   },
   {
+    id: 30,
+    slug: 'mural-decorativo-personalizado-mascota',
+    name: 'Mural decorativo personalizado de mascota',
+    category: 'Personalizados',
+    material: 'PLA',
+    description: `Original mural decorativo personalizado a partir de una fotografía real que aportará un toque único, emotivo y lleno de personalidad a tu hogar. Ideal para decorar el salón, un dormitorio, el recibidor o para sorprender con un regalo inolvidable a cualquier amante de los animales.
+
+Transformamos tu foto favorita en una elegante silueta de líneas geométricas y estilo minimalista que captura a la perfección la esencia y la expresión de tu mascota. Una pieza moderna, ligera y con relieve que convierte tus recuerdos más especiales en una auténtica obra de arte para vestir cualquier pared.
+
+Medidas:
+- Modelo grande: 45 cm de alto × 5 mm de grosor (el ancho varía según la foto)
+- Modelo pequeño: 24 cm de alto × 5 mm de grosor (el ancho varía según la foto)`,
+    sizes: [
+      'Modelo grande: 45 cm de alto × 5 mm de grosor (ancho variable según la foto)',
+      'Modelo pequeño: 24 cm de alto × 5 mm de grosor (ancho variable según la foto)',
+    ],
+    image: '/images/productos/personalizados/mural-de-mascota-personalizado.png',
+    images: [
+      '/images/productos/personalizados/mural-de-mascota-personalizado.png',
+      '/images/productos/personalizados/mural-mascota-foto-original.png',
+    ],
+  },
+  {
     id: 27,
     slug: 'letrero-personalizable-relieve',
     name: 'Letrero personalizable con texto en relieve',
@@ -287,13 +310,75 @@ Medidas:
     modelDefaultColor: '#F2E8D0',
   },
   {
+    id: 31,
+    slug: 'posavasos-flor-de-pascua',
+    name: 'Posavasos Flor de Pascua con maceta',
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Original set de posavasos navideño con forma de Flor de Pascua (Poinsettia) en tonos rojo y blanco que aportará calidez, alegría y un ambiente festivo muy especial a tu hogar. Ideal para vestir la mesa en las comidas y cenas de Navidad, decorar una cómoda o sorprender con un regalo tan práctico como encantador.
+
+Su ingenioso diseño 2 en 1 combina utilidad y espíritu navideño a la perfección: cada una de sus flores en rojo y blanco, con delicados detalles en sus pétalos, funciona como un posavasos individual. Cuando no los estés usando, se colocan sobre sus originales tallos a rayas rojas y blancas, al estilo bastón de caramelo, y su maceta roja para lucir como una preciosa planta navideña que no necesita cuidados.
+
+Medidas:
+- Planta completa: 20 cm de alto`,
+    image: '/images/productos/navidad/posavasos-flor-de-pascua.png',
+  },
+  {
+    id: 32,
+    slug: 'contenedor-cupcake-pan-jengibre',
+    name: 'Contenedor de cupcake de pan de jengibre',
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Encantador contenedor navideño con forma de cupcake y muñeco de pan de jengibre en tonos rojo, blanco y marrón que aportará un toque dulce, divertido y muy acogedor a tu hogar. Ideal para guardar bombones, pequeños detalles o accesorios cotidianos, decorar la cocina o el salón en Navidad, o sorprender con un regalo tan práctico como original.
+
+Su cuidado diseño combina una base roja acanalada, inspirada en los clásicos moldes de magdalena, con una tapa blanca que imita un apetitoso glaseado derretido. Como broche final, un simpático muñeco de jengibre corona la tapa y sirve tanto de detalle decorativo como de práctico tirador para abrir y cerrar el recipiente con total comodidad.
+
+Medidas:
+- Contenedor grande: 10,6 × 10,6 × 11,5 cm
+- Contenedor pequeño: 9 × 9 × 10 cm`,
+    sizes: [
+      'Contenedor grande: 10,6 × 10,6 × 11,5 cm',
+      'Contenedor pequeño: 9 × 9 × 10 cm',
+    ],
+    image: '/images/productos/navidad/contenedores-cupcake-pan-jengibre.png',
+    images: [
+      '/images/productos/navidad/contenedores-cupcake-pan-jengibre.png',
+      '/images/productos/navidad/contenedor-cupcake-pan-jengibre-abierto.png',
+    ],
+    imageFit: 'contain',
+  },
+  {
+    id: 33,
+    slug: 'contenedor-gnomo-navideno',
+    name: 'Contenedor de gnomo navideño',
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Encantador contenedor con forma de gnomo navideño en cálidos tonos arena, rojo y blanco que aportará ternura, alegría y un ambiente muy acogedor a tu hogar durante las fiestas. Ideal para guardar bombones, dulces o pequeños objetos, decorar una estantería o mesa de centro, o para sorprender con un regalo tan práctico como adorable.
+
+Su cuidado diseño combina un cuerpo acanalado de estilo moderno, una barba con sutil relieve texturizado y su simpática nariz redondeada. Además, su clásico gorro puntiagudo —en versión rojo liso o con alegres rayas rojas y blancas— hace las veces de tapa extraíble para que puedas abrirlo cómodamente y mantener tus cosas guardadas con mucho encanto.
+
+Medidas:
+- Contenedor grande: 11,3 × 11,4 × 16 cm
+- Contenedor pequeño: 9,6 × 9,7 × 14 cm`,
+    sizes: [
+      'Contenedor grande: 11,3 × 11,4 × 16 cm',
+      'Contenedor pequeño: 9,6 × 9,7 × 14 cm',
+    ],
+    image: '/images/productos/navidad/contenedor-gnomo-navideno.png',
+    images: [
+      '/images/productos/navidad/contenedor-gnomo-navideno.png',
+      '/images/productos/navidad/contenedor-gnomo-navideno-abierto.png',
+    ],
+    imageFit: 'contain',
+  },
+  {
     id: 16,
     slug: 'posavasos-monstera-con-maceta',
     name: 'Posavasos Monstera con maceta',
     category: 'Hogar',
     isPopular: true,
     material: 'PLA',
-    description: `Original set de posavasos con forma de planta Monstera en tonos verde oliva y arena que aportará frescura, estilo y un toque natural a tu hogar. Ideal para decorar la mesa del salón, un escritorio o para sorprender con un regalo tan práctico como decorativo.
+    description: `Original set de posavasos con forma de planta Monstera, disponible en diferentes combinaciones de color como verde oliva y arena o morado y arena, que aportará frescura, estilo y un toque natural a tu hogar. Ideal para decorar la mesa del salón, un escritorio o para sorprender con un regalo tan práctico como decorativo.
 
 Su ingenioso diseño 2 en 1 combina utilidad y decoración a la perfección: cada una de sus hojas con delicadas nervaduras en contraste funciona como un posavasos individual, y cuando no los estés usando, se colocan sobre los tallos de su maceta texturizada para lucir como una preciosa planta que no necesita cuidados.
 
@@ -307,7 +392,36 @@ Medidas:
       '/images/productos/hogar/planta-monstera-posavasos.webp',
       '/images/productos/hogar/posavasos-hoja-monstera.webp',
       '/images/productos/hogar/set-posavasos-monstera.webp',
+      '/images/productos/hogar/monstera-posavasos-morada.png',
     ],
+  },
+  {
+    id: 28,
+    slug: 'posavasos-monstera-thai-constellation',
+    name: 'Posavasos Monstera Thai Constellation con maceta',
+    category: 'Hogar',
+    material: 'PLA',
+    description: `Llamativo set de posavasos con forma de planta Monstera Thai Constellation en tonos verde y blanco que aportará frescura, originalidad y un toque botánico muy especial a tu hogar. Ideal para decorar la mesa del salón, un escritorio o para sorprender con un regalo tan práctico como decorativo a cualquier amante de las plantas.
+
+Su ingenioso diseño 2 en 1 combina estética y utilidad a la perfección: cada una de sus hojas, con el característico patrón variegado en verde y blanco, funciona como un posavasos individual. Cuando no los estés utilizando, se colocan sobre su elegante maceta blanca con relieve geométrico de ondas para lucir como una preciosa planta que no necesita cuidados.
+
+Medidas:
+- Planta completa: 27 cm de alto`,
+    image: '/images/productos/hogar/monstera-thai-constellation-posavasos.png',
+  },
+  {
+    id: 29,
+    slug: 'bonsai-decorativo-tronco-retorcido',
+    name: 'Bonsái decorativo de tronco retorcido',
+    category: 'Hogar',
+    material: 'PLA',
+    description: `Llamativo bonsái decorativo de tronco retorcido en un elegante contraste rojo y negro que aportará armonía, personalidad y un toque zen muy especial a tu hogar. Ideal para decorar el salón, un escritorio, una estantería o para sorprender con un regalo tan original como duradero.
+
+Su cuidado diseño combina un tronco negro de líneas sinuosas y textura orgánica con copas de follaje en un vibrante color rojo con un llamativo acabado texturizado. Todo ello reposa sobre una moderna maceta roja decorada con finas líneas blancas, permitiéndote disfrutar de toda la belleza y serenidad de un bonsái sin necesidad de cuidados ni riego.
+
+Medidas:
+- Bonsái: 24 × 16 cm`,
+    image: '/images/productos/hogar/bonsai-retorcido.png',
   },
   {
     id: 17,
