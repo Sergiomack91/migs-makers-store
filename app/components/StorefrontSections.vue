@@ -268,7 +268,7 @@ async function submitContactForm() {
               </div>
             </NuxtLink>
             <div class="mt-auto w-full pt-4">
-              <ProductContactActions :product-name="product.name" compact />
+              <ProductPriceButton :product-name="product.name" :price="product.price" :price-options="product.priceOptions" :price-note="product.priceNote" />
             </div>
           </article>
         </div>
@@ -314,7 +314,7 @@ async function submitContactForm() {
               </div>
             </NuxtLink>
             <div class="mt-auto w-full pt-4">
-              <ProductContactActions :product-name="product.name" compact />
+              <ProductPriceButton :product-name="product.name" :price="product.price" :price-options="product.priceOptions" :price-note="product.priceNote" />
             </div>
           </article>
           <p v-if="featuredProducts.length === 0" class="w-full shrink-0 text-sm text-migs-text">
@@ -452,7 +452,7 @@ async function submitContactForm() {
                   </div>
                 </NuxtLink>
                 <div class="mt-auto w-full pt-4">
-                  <ProductContactActions :product-name="product.name" compact />
+                  <ProductPriceButton :product-name="product.name" :price="product.price" :price-options="product.priceOptions" :price-note="product.priceNote" />
                 </div>
               </article>
               <p v-if="featuredProducts.length === 0" class="w-full shrink-0 text-sm text-migs-text">
@@ -511,7 +511,7 @@ async function submitContactForm() {
                   </div>
                 </NuxtLink>
                 <div class="mt-auto w-full pt-4">
-                  <ProductContactActions :product-name="product.name" compact />
+                  <ProductPriceButton :product-name="product.name" :price="product.price" :price-options="product.priceOptions" :price-note="product.priceNote" />
                 </div>
               </article>
               <p

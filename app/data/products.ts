@@ -11,6 +11,12 @@ export const productCategories = [
 
 export type ProductCategory = Exclude<(typeof productCategories)[number]['title'], 'Los más destacados'>
 
+export interface ProductPriceOption {
+  label: string
+  price?: number
+  isAddon?: boolean
+}
+
 export const productColors = [
   { name: 'Verde Manzana', hex: '#B5DB81' },
   { name: 'Verde hierba', hex: '#58C680' },
@@ -33,6 +39,9 @@ export interface Product {
   id: number
   slug: string
   name: string
+  price?: number
+  priceOptions?: ProductPriceOption[]
+  priceNote?: string
   category: ProductCategory
   isPopular?: boolean
   material: string
@@ -51,6 +60,11 @@ export const products: Product[] = [
     id: 23,
     slug: 'figuras-personalizadas-chibi',
     name: 'Figuras personalizadas estilo chibi',
+    priceOptions: [
+      { label: 'Familia de 4 personas (incluye peana conjunta)', price: 160 },
+      { label: 'Familia de 3 personas (incluye peana conjunta)', price: 130 },
+      { label: '2 personas (incluye peana conjunta)', price: 100 },
+    ],
     category: 'Personalizados',
     material: 'PLA',
     description: `Originales figuras personalizadas de estilo chibi que aportarán un toque único, entrañable y lleno de personalidad a tu hogar. Ideales para decorar una estantería, un escritorio o para sorprender con un regalo inolvidable en aniversarios, cumpleaños, bodas o cualquier ocasión especial.
@@ -62,6 +76,10 @@ Su diseño totalmente a medida permite recrear a parejas, familias e incluso a t
     id: 30,
     slug: 'mural-decorativo-personalizado-mascota',
     name: 'Mural decorativo personalizado de mascota',
+    priceOptions: [
+      { label: 'Tamaño grande', price: 38 },
+      { label: 'Tamaño pequeño', price: 25 },
+    ],
     category: 'Personalizados',
     material: 'PLA',
     description: `Original mural decorativo personalizado a partir de una fotografía real que aportará un toque único, emotivo y lleno de personalidad a tu hogar. Ideal para decorar el salón, un dormitorio, el recibidor o para sorprender con un regalo inolvidable a cualquier amante de los animales.
@@ -85,6 +103,7 @@ Medidas:
     id: 27,
     slug: 'letrero-personalizable-relieve',
     name: 'Letrero personalizable con texto en relieve',
+    priceNote: 'Precio a consultar según diseño y tamaño.',
     category: 'Personalizados',
     material: 'PLA',
     description: `Original letrero personalizable con relieve que aportará un toque divertido, único y lleno de personalidad a cualquier espacio. Ideal para decorar un escritorio, una estantería o para sorprender con un regalo inolvidable en jubilaciones, cumpleaños, aniversarios o cualquier fecha especial.
@@ -96,6 +115,21 @@ Su diseño totalmente a medida te permite elegir el texto, la fecha y la combina
     id: 2,
     slug: 'figura-personalizada-pintada',
     name: 'Figura personalizada pintada',
+    priceOptions: [
+      { label: 'Figura humana · 6 cm', price: 39 },
+      { label: 'Figura humana · 10 cm', price: 49 },
+      { label: 'Figura humana · 15 cm', price: 64 },
+      { label: 'Figura humana · 20 cm', price: 79 },
+      { label: 'Figura animal · 6 cm', price: 29 },
+      { label: 'Figura animal · 10 cm', price: 39 },
+      { label: 'Figura animal · 15 cm', price: 54 },
+      { label: 'Figura animal · 20 cm', price: 69 },
+      { label: 'Complementos para figuras', price: 3, isAddon: true },
+      { label: 'Peana sin nombre', price: 5, isAddon: true },
+      { label: 'Peana con nombre', price: 10, isAddon: true },
+      { label: 'Caja para figura de 6 o 10 cm', price: 10, isAddon: true },
+      { label: 'Entrega express (1,5–2 semanas)', price: 20, isAddon: true },
+    ],
     category: 'Personalizados',
     isPopular: true,
     material: 'PLA',
@@ -112,6 +146,7 @@ Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detall
     id: 3,
     slug: 'reno-decorativo',
     name: 'Reno decorativo de 17 cm',
+    price: 6.5,
     category: 'Navidad',
     material: 'PLA',
     description:
@@ -124,6 +159,7 @@ Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detall
     id: 4,
     slug: 'casa-thunder-road-vendetta',
     name: 'Casa para Thunder Road: Vendetta',
+    price: 1,
     category: 'Juegos de mesa',
     material: 'PLA',
     description:
@@ -134,6 +170,7 @@ Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detall
     id: 5,
     slug: 'rampa-thunder-road-vendetta',
     name: 'Rampa para Thunder Road: Vendetta',
+    price: 1,
     category: 'Juegos de mesa',
     material: 'PLA',
     description:
@@ -144,6 +181,7 @@ Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detall
     id: 6,
     slug: 'cascanueces-rojo',
     name: 'Cascanueces navideño rojo',
+    price: 6.5,
     category: 'Navidad',
     material: 'PLA',
     description: `Llamativo cascanueces navideño en un vibrante color rojo que aportará un toque moderno y un ambiente festivo a tu hogar. Ideal para decorar una estantería, el recibidor o para regalar.
@@ -159,6 +197,7 @@ Medidas: 20,9 cm de alto.`,
     id: 7,
     slug: 'reyes-magos-blancos',
     name: 'Reyes Magos decorativos blancos',
+    price: 15,
     category: 'Navidad',
     material: 'PLA',
     description: `Elegante conjunto de los Reyes Magos en un impecable color blanco que aportará sofisticación y un toque de paz a tu decoración navideña. Ideal para crear un belén moderno, lucir sobre una consola o sorprender con un regalo especial.
@@ -174,6 +213,7 @@ Medidas: 12 cm de alto cada figura.`,
     id: 8,
     slug: 'abrazo-sagrado-natividad',
     name: 'Abrazo sagrado de la Natividad',
+    price: 7.5,
     category: 'Navidad',
     material: 'PLA',
     description: `Conmovedora figura del Abrazo sagrado de la Natividad en un puro color blanco que aportará ternura y un ambiente de paz a tu hogar. Ideal para presidir un mueble, crear un rincón navideño muy especial o para hacer un regalo entrañable.
@@ -189,6 +229,7 @@ Medidas: 8,6 × 6,2 × 10 cm.`,
     id: 9,
     slug: 'conejo-decorativo-contenedor',
     name: 'Conejo decorativo con contenedor',
+    price: 12,
     category: 'Hogar',
     material: 'PLA',
     description: `Original figura decorativa con forma de conejo en tonos blanco y rojo que aportará un toque divertido y funcional a tu hogar. Ideal para decorar la habitación de los más pequeños, una estantería o como detalle sorpresa para regalar.
@@ -208,6 +249,7 @@ Medidas: 17,2 cm de alto.`,
     id: 10,
     slug: 'pareja-buhos-decorativos',
     name: 'Pareja de búhos decorativos',
+    price: 15,
     category: 'Hogar',
     material: 'PLA',
     description: `Encantadora pareja de búhos decorativos en contraste blanco y negro que aportará un toque de sabiduría y elegancia a tu hogar. Ideal para decorar una estantería, un escritorio o para hacer un regalo muy original.
@@ -225,6 +267,12 @@ Medidas:
     id: 11,
     slug: 'recipientes-hexagonales-magneticos',
     name: 'Recipientes hexagonales magnéticos',
+    priceOptions: [
+      { label: 'Unidad individual', price: 7 },
+      { label: 'Kit de 3 unidades', price: 18 },
+      { label: 'Kit de 6 unidades', price: 30 },
+      { label: 'Kit de 9 unidades' },
+    ],
     category: 'Juegos de mesa',
     material: 'PLA',
     formats: ['Unidad individual', 'Kit de 3 unidades', 'Kit de 6 unidades', 'Kit de 9 unidades'],
@@ -241,11 +289,12 @@ Medidas:
     id: 12,
     slug: 'gato-decorativo-farolillo-colgante',
     name: 'Gato decorativo con farolillo colgante',
+    price: 10,
     category: 'Hogar',
     material: 'PLA',
     description: `Encantadora figura decorativa de un gato blanco sosteniendo un farolillo colgante que aportará calidez, ternura y un toque mágico a tu hogar. Ideal para colocar en el borde de una estantería, una mesilla de noche o para hacer un regalo inolvidable a cualquier amante de los gatos.
 
-Su diseño minimalista y juguetón aprovecha el borde del mueble para crear una escena llena de vida, proyectando una luz suave y acogedora desde la lámpara. Además, su práctico formato se adapta fácilmente a velas de hasta 4 cm de diámetro para iluminar cualquier rincón con total comodidad.
+Su diseño minimalista y juguetón aprovecha el borde del mueble para crear una escena llena de vida. El farolillo incluye una luz LED a pilas que proporciona una iluminación suave y acogedora. También admite velas de hasta 4 cm de diámetro para iluminar cualquier rincón.
 
 Medidas:
 - Gato: 16 cm de alto
@@ -264,6 +313,7 @@ Medidas:
     id: 13,
     slug: 'la-casita-del-pino',
     name: 'La Casita del Pino',
+    price: 6,
     category: 'Navidad',
     material: 'PLA',
     description: `Encantadora decoración navideña «La Casita del Pino» que aportará calidez, magia y un ambiente de cuento a tu hogar. Ideal para colgar en el árbol de Navidad, iluminar un rincón especial o para hacer un regalo entrañable.
@@ -280,6 +330,7 @@ Medidas:
     id: 14,
     slug: 'conjunto-buey-y-mula',
     name: 'Conjunto de buey y mula',
+    price: 8,
     category: 'Navidad',
     material: 'PLA',
     description: `Bonito conjunto de buey y mula en un cálido tono arena natural que aportará ternura y armonía a tu decoración navideña. Ideal para completar un belén moderno, lucir sobre una cómoda o hacer un regalo muy especial.
@@ -297,6 +348,7 @@ Medidas:
     id: 15,
     slug: 'adorno-gato-copo-de-nieve',
     name: 'Adorno navideño de gato y copo de nieve',
+    price: 3,
     category: 'Navidad',
     material: 'PLA',
     description: `Simpático adorno navideño de un gato colgando de un copo de nieve en un suave tono blanco que aportará ternura y un toque divertido a tu hogar. Ideal para colgar en el árbol de Navidad, dar vida a un rincón festivo o para hacer un detalle inolvidable a cualquier amante de los gatos.
@@ -313,6 +365,7 @@ Medidas:
     id: 31,
     slug: 'posavasos-flor-de-pascua',
     name: 'Posavasos Flor de Pascua con maceta',
+    price: 20,
     category: 'Navidad',
     material: 'PLA',
     description: `Original set de posavasos navideño con forma de Flor de Pascua (Poinsettia) en tonos rojo y blanco que aportará calidez, alegría y un ambiente festivo muy especial a tu hogar. Ideal para vestir la mesa en las comidas y cenas de Navidad, decorar una cómoda o sorprender con un regalo tan práctico como encantador.
@@ -327,6 +380,7 @@ Medidas:
     id: 32,
     slug: 'contenedor-cupcake-pan-jengibre',
     name: 'Contenedor de cupcake de pan de jengibre',
+    price: 12,
     category: 'Navidad',
     material: 'PLA',
     description: `Encantador contenedor navideño con forma de cupcake y muñeco de pan de jengibre en tonos rojo, blanco y marrón que aportará un toque dulce, divertido y muy acogedor a tu hogar. Ideal para guardar bombones, pequeños detalles o accesorios cotidianos, decorar la cocina o el salón en Navidad, o sorprender con un regalo tan práctico como original.
@@ -351,6 +405,7 @@ Medidas:
     id: 33,
     slug: 'contenedor-gnomo-navideno',
     name: 'Contenedor de gnomo navideño',
+    price: 12,
     category: 'Navidad',
     material: 'PLA',
     description: `Encantador contenedor con forma de gnomo navideño en cálidos tonos arena, rojo y blanco que aportará ternura, alegría y un ambiente muy acogedor a tu hogar durante las fiestas. Ideal para guardar bombones, dulces o pequeños objetos, decorar una estantería o mesa de centro, o para sorprender con un regalo tan práctico como adorable.
@@ -375,6 +430,7 @@ Medidas:
     id: 16,
     slug: 'posavasos-monstera-con-maceta',
     name: 'Posavasos Monstera con maceta',
+    price: 20,
     category: 'Hogar',
     isPopular: true,
     material: 'PLA',
@@ -399,6 +455,7 @@ Medidas:
     id: 28,
     slug: 'posavasos-monstera-thai-constellation',
     name: 'Posavasos Monstera Thai Constellation con maceta',
+    price: 20,
     category: 'Hogar',
     material: 'PLA',
     description: `Llamativo set de posavasos con forma de planta Monstera Thai Constellation en tonos verde y blanco que aportará frescura, originalidad y un toque botánico muy especial a tu hogar. Ideal para decorar la mesa del salón, un escritorio o para sorprender con un regalo tan práctico como decorativo a cualquier amante de las plantas.
@@ -413,6 +470,7 @@ Medidas:
     id: 29,
     slug: 'bonsai-decorativo-tronco-retorcido',
     name: 'Bonsái decorativo de tronco retorcido',
+    price: 20,
     category: 'Hogar',
     material: 'PLA',
     description: `Llamativo bonsái decorativo de tronco retorcido en un elegante contraste rojo y negro que aportará armonía, personalidad y un toque zen muy especial a tu hogar. Ideal para decorar el salón, un escritorio, una estantería o para sorprender con un regalo tan original como duradero.
@@ -427,6 +485,10 @@ Medidas:
     id: 17,
     slug: 'letras-personalizadas-para-chicas',
     name: 'Letras personalizadas para chicas',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
     category: 'Letras personalizadas',
     isPopular: true,
     material: 'PLA',
@@ -443,6 +505,10 @@ Medidas:
     id: 34,
     slug: 'letras-personalizadas-para-chicos',
     name: 'Letras personalizadas para chicos',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
     category: 'Letras personalizadas',
     material: 'PLA',
     description: `Originales letras con nombre personalizadas con un diseño inspirado en el anime, ideales para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños o cualquier ocasión.
@@ -458,6 +524,7 @@ Medidas:
     id: 18,
     slug: 'inserto-organizador-nijar',
     name: 'Inserto organizador para Níjar',
+    price: 12,
     category: 'Juegos de mesa',
     material: 'PLA',
     description: `Práctico inserto organizador para el juego de mesa Níjar en un llamativo color azul que aportará orden, comodidad y rapidez a todas tus partidas. Ideal para mantener cada componente perfectamente clasificado, ahorrar tiempo de preparación o hacer un regalo muy útil a cualquier aficionado a los juegos de mesa.
@@ -497,6 +564,7 @@ Su cuidado diseño incluye todos los componentes con un nivel de detalle increí
     id: 19,
     slug: 'portavelas-corazon-acanalado',
     name: 'Portavelas corazón acanalado',
+    price: 5,
     category: 'Hogar',
     material: 'PLA',
     description: `Romántico portavelas con forma de corazón en un intenso color rojo que aportará calidez y un ambiente íntimo y acogedor a tu hogar. Ideal para decorar una cena especial, dar un toque de luz a la mesilla de noche o sorprender con un detalle lleno de encanto en aniversarios, San Valentín o cualquier ocasión.
@@ -517,6 +585,7 @@ Medidas:
     id: 20,
     slug: 'duo-cactus-efecto-punto',
     name: 'Dúo de cactus decorativos con efecto punto',
+    price: 12,
     category: 'Hogar',
     material: 'PLA',
     description: `Encantador dúo de cactus con efecto punto en tonos verde oliva y arena que aportará calidez, frescura y un toque artesanal a tu hogar. Ideal para decorar un escritorio, una estantería o para hacer un regalo muy original a quienes adoran las plantas pero prefieren olvidarse de regarlas.
@@ -532,6 +601,7 @@ Medidas:
     id: 21,
     slug: 'tarjeta-de-visita-personalizada',
     name: 'Tarjeta de visita personalizada',
+    priceNote: 'Precio a consultar según diseño.',
     category: 'Otros',
     material: 'PLA',
     description: `Original tarjeta de visita personalizada que aportará un toque moderno, profesional y diferenciador a tu marca. Ideal para destacar en eventos, ferias, reuniones con clientes o para causar una primera impresión inolvidable.
@@ -546,6 +616,7 @@ Medidas:
     id: 22,
     slug: 'portal-belen-columnas-trenzadas',
     name: 'Portal de belén con columnas trenzadas',
+    price: 10,
     category: 'Navidad',
     material: 'PLA',
     description: `Bonito portal de belén en tonos naturales que aportará calidez y un ambiente acogedor a tu decoración navideña. Ideal para enmarcar la Sagrada Familia, lucir sobre una cómoda o mesa, o para hacer un regalo muy especial.
@@ -562,6 +633,7 @@ Medidas:
     id: 26,
     slug: 'belen-completo-tonos-naturales',
     name: 'Belén completo en tonos naturales',
+    price: 35,
     category: 'Navidad',
     isPopular: true,
     material: 'PLA',

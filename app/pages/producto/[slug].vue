@@ -148,11 +148,12 @@ useSeoMeta({
             Los colores se ofrecen como opciones de personalización; confirmaremos su disponibilidad para cada modelo.
           </p>
         </fieldset>
-        <ProductContactActions
+        <ProductPriceButton
           :product-name="product.name"
-          :size="selectedSize"
-          :format="selectedFormat"
-          :color="selectedColor"
+          :price="product.price"
+          :price-options="product.priceOptions"
+          :price-note="product.priceNote"
+          class="mb-3"
         />
         <p class="mt-6 border-t border-migs-border/60 pt-5 text-sm leading-relaxed text-migs-text">
           El color seleccionado se incluirá en tu consulta. También puedes preguntarnos por cambios de tamaño u otras modificaciones para este modelo.

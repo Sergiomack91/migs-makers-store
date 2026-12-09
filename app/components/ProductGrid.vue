@@ -92,7 +92,7 @@ const { instagramUrl, whatsappUrl } = useStorefrontContact()
               </div>
             </NuxtLink>
             <div class="mt-auto w-full pt-4">
-              <ProductContactActions :product-name="product.name" compact />
+              <ProductPriceButton :product-name="product.name" :price="product.price" :price-options="product.priceOptions" :price-note="product.priceNote" />
             </div>
           </article>
         </div>
