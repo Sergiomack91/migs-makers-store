@@ -262,7 +262,7 @@ async function submitContactForm() {
                   :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'"
                 >
               </div>
-              <div class="mt-4 min-h-16">
+              <div class="mt-4 min-h-[4.5rem]">
                 <h3 class="line-clamp-2 font-semibold text-migs-logo transition-colors group-hover:text-migs-text">{{ product.name }}</h3>
                 <p class="mt-1 text-sm text-migs-text">{{ product.category }} · {{ product.material }}</p>
               </div>
@@ -306,7 +306,7 @@ async function submitContactForm() {
                   <span class="text-sm font-medium">Imagen próximamente</span>
                 </div>
               </div>
-              <div class="mt-4 flex min-h-16 items-start justify-between gap-3">
+              <div class="mt-4 flex min-h-[4.5rem] items-start justify-between gap-3">
                 <div>
                   <h3 class="line-clamp-2 font-semibold text-migs-logo transition-colors group-hover:text-migs-text">{{ product.name }}</h3>
                   <p class="mt-1 text-sm text-migs-text">{{ product.material }}</p>
@@ -444,7 +444,7 @@ async function submitContactForm() {
                       <span class="text-sm font-medium">Imagen próximamente</span>
                     </div>
                   </div>
-                  <div class="mt-4 flex min-h-16 items-start justify-between gap-3">
+                  <div class="mt-4 flex min-h-[4.5rem] items-start justify-between gap-3">
                     <div>
                       <h4 class="line-clamp-2 font-semibold text-migs-logo transition-colors group-hover:text-migs-text">{{ product.name }}</h4>
                       <p class="mt-1 text-sm text-migs-text">{{ product.material }}</p>
@@ -503,7 +503,7 @@ async function submitContactForm() {
                       <span class="text-sm font-medium">Imagen próximamente</span>
                     </div>
                   </div>
-                  <div class="mt-4 flex min-h-16 items-start justify-between gap-3">
+                  <div class="mt-4 flex min-h-[4.5rem] items-start justify-between gap-3">
                     <div>
                       <h4 class="line-clamp-2 font-semibold text-migs-logo transition-colors group-hover:text-migs-text">{{ product.name }}</h4>
                       <p class="mt-1 text-sm text-migs-text">{{ product.material }}</p>

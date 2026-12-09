@@ -74,6 +74,9 @@ const { instagramUrl, whatsappUrl } = useStorefrontContact()
                   :src="product.image"
                   :alt="product.name"
                   loading="lazy"
+                  draggable="false"
+                  @contextmenu.prevent
+                  @dragstart.prevent
                   class="h-full w-full transition-transform duration-500 group-hover:scale-105"
                   :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'"
                 >
@@ -84,7 +87,7 @@ const { instagramUrl, whatsappUrl } = useStorefrontContact()
                   Foto de ejemplo
                 </span>
               </div>
-              <div class="mt-4 flex min-h-16 items-start justify-between gap-3">
+              <div class="mt-4 flex min-h-[4.5rem] items-start justify-between gap-3">
                 <div>
                   <h3 class="line-clamp-2 font-semibold text-migs-logo transition-colors group-hover:text-migs-text">{{ product.name }}</h3>
                   <p class="mt-1 text-sm text-migs-text">{{ product.material }}</p>

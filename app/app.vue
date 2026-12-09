@@ -60,4 +60,20 @@ useHead(() => ({
 }))
 
 const { whatsappUrl } = useStorefrontContact()
+
+function preventImageDownload(event: Event) {
+  if (event.target instanceof HTMLImageElement) {
+    event.preventDefault()
+  }
+}
+
+onMounted(() => {
+  document.addEventListener('contextmenu', preventImageDownload)
+  document.addEventListener('dragstart', preventImageDownload)
+})
+
+onBeforeUnmount(() => {
+  document.removeEventListener('contextmenu', preventImageDownload)
+  document.removeEventListener('dragstart', preventImageDownload)
+})
 </script>

@@ -33,7 +33,7 @@ function closeOnBackdrop(event: MouseEvent) {
   <div>
     <button
       type="button"
-      class="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-migs-border bg-white px-4 py-2.5 text-sm font-semibold text-migs-logo transition-colors hover:bg-migs-bg focus:outline-none focus:ring-2 focus:ring-migs-logo"
+      class="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-migs-text bg-migs-text px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:border-migs-logo hover:bg-migs-logo focus:outline-none focus:ring-2 focus:ring-migs-text"
       :aria-label="`Ver precio de ${productName}`"
       @click="dialog?.showModal()"
     >
