@@ -171,7 +171,7 @@ onBeforeUnmount(() => {
 <template>
   <div
     ref="container"
-    class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-migs-bg"
+    class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg"
   >
     <img
       v-if="poster && (!isReady || errorMessage)"

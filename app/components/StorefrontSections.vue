@@ -248,11 +248,11 @@ async function submitContactForm() {
           aria-label="Novedades"
           role="region"
           tabindex="0"
-          class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:p-0"
+          class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:scroll-px-0 sm:p-0"
         >
           <article v-for="product in latestProducts" :key="product.id" class="group flex h-full w-[78%] max-w-[18rem] shrink-0 snap-start flex-col sm:w-72">
             <NuxtLink :to="`/producto/${product.slug}`" class="flex flex-1 flex-col">
-              <div class="relative aspect-[4/5] overflow-hidden rounded-2xl bg-migs-bg shadow-sm ring-1 ring-migs-border/50">
+              <div class="relative aspect-[4/5] overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg shadow-sm">
                 <img
                   v-if="product.image"
                   :src="product.image"
@@ -285,11 +285,11 @@ async function submitContactForm() {
           aria-label="Productos destacados"
           role="region"
           tabindex="0"
-          class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:p-0"
+          class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:scroll-px-0 sm:p-0"
         >
           <article v-for="product in featuredProducts" :key="product.id" class="group flex h-full w-[78%] max-w-[18rem] shrink-0 snap-start flex-col rounded-2xl sm:w-72">
             <NuxtLink :to="`/producto/${product.slug}`" class="flex flex-1 flex-col">
-              <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl bg-migs-bg shadow-sm ring-1 ring-migs-border/50">
+              <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg shadow-sm">
                 <img
                   v-if="product.image"
                   :src="product.image"
@@ -419,7 +419,7 @@ async function submitContactForm() {
               aria-label="Productos más destacados"
               role="region"
               tabindex="0"
-              class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:p-0"
+              class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:scroll-px-0 sm:p-0"
             >
               <article
                 v-for="product in featuredProducts"
@@ -427,7 +427,7 @@ async function submitContactForm() {
                 class="group flex h-full w-[78%] max-w-[18rem] shrink-0 snap-start flex-col rounded-2xl sm:w-72"
               >
                 <NuxtLink :to="`/producto/${product.slug}`" class="flex flex-1 flex-col">
-                  <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl bg-migs-bg shadow-sm ring-1 ring-migs-border/50">
+                  <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg shadow-sm">
                     <img
                       v-if="product.image"
                       :src="product.image"
@@ -478,7 +478,7 @@ async function submitContactForm() {
               :aria-label="`Productos de ${section.title}`"
               role="region"
               tabindex="0"
-              class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:p-0"
+              class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 sm:mx-0 sm:gap-6 sm:overflow-x-auto sm:p-0"
             >
               <article
                 v-for="product in products.filter((item) => item.category === section.title)"
@@ -486,7 +486,7 @@ async function submitContactForm() {
                 class="group flex h-full w-[78%] max-w-[18rem] shrink-0 snap-start flex-col rounded-2xl sm:w-72"
               >
                 <NuxtLink :to="`/producto/${product.slug}`" class="flex flex-1 flex-col">
-                  <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl bg-migs-bg shadow-sm ring-1 ring-migs-border/50">
+                  <div class="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg shadow-sm">
                     <img
                       v-if="product.image"
                       :src="product.image"

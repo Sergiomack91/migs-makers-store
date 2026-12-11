@@ -60,25 +60,27 @@ useSeoMeta({
         <p v-if="product.model3d" class="mb-3 text-sm text-migs-text">
           Pulse en Vista 3D para ver cómo quedan los colores en la figura.
         </p>
-        <Product3DPreview
-          v-if="product.model3d && hasOpened3dPreview"
-          v-show="previewMode === '3d'"
-          :src="product.model3d"
-          :color="selectedColorHex"
-          :poster="selectedProductImage"
-          :alt="product.name"
-        />
-        <div v-show="previewMode === 'photo' || !product.model3d" class="relative flex aspect-[4/5] w-full items-center justify-center overflow-hidden rounded-2xl bg-migs-bg">
-          <img v-if="selectedProductImage" :src="selectedProductImage" :alt="product.name" class="h-full w-full object-center" :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'">
-          <div v-else class="flex flex-col items-center gap-3 text-migs-text">
-            <svg class="h-16 w-16 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-              <path d="M8 16.5 24 8l16 8.5v16L24 41 8 32.5v-16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-              <path d="m8.5 16.8 15.5 8.4 15.5-8.4M24 25.5V40" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-            </svg>
-            <span class="text-sm font-medium">Imagen próximamente</span>
+        <div class="px-2 md:px-0">
+          <Product3DPreview
+            v-if="product.model3d && hasOpened3dPreview"
+            v-show="previewMode === '3d'"
+            :src="product.model3d"
+            :color="selectedColorHex"
+            :poster="selectedProductImage"
+            :alt="product.name"
+          />
+          <div v-show="previewMode === 'photo' || !product.model3d" class="relative flex aspect-[4/5] w-full items-center justify-center overflow-hidden rounded-2xl border border-migs-border/50 bg-migs-bg">
+            <img v-if="selectedProductImage" :src="selectedProductImage" :alt="product.name" class="h-full w-full object-center" :class="product.imageFit === 'contain' ? 'object-contain' : 'object-cover'">
+            <div v-else class="flex flex-col items-center gap-3 text-migs-text">
+              <svg class="h-16 w-16 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M8 16.5 24 8l16 8.5v16L24 41 8 32.5v-16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="m8.5 16.8 15.5 8.4 15.5-8.4M24 25.5V40" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+              <span class="text-sm font-medium">Imagen próximamente</span>
+            </div>
           </div>
         </div>
-        <div v-if="productImages.length > 1" class="mt-3 flex gap-3">
+        <div v-if="productImages.length > 1" class="mt-3 flex gap-3 px-2 md:px-0">
           <button
             v-for="(image, index) in productImages"
             :key="image"
