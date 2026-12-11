@@ -59,9 +59,10 @@ const { emailAddress } = useStorefrontContact()
           consulta no debe describirse como consentimiento si se utiliza otra base jurídica.
         </p>
         <p class="mt-2">
-          <strong>Proveedores:</strong> Formspree procesa los envíos del formulario y Vercel aloja el sitio. Revisa sus
-          condiciones, acuerdos de tratamiento, plazos de conservación, ubicaciones de tratamiento y posibles
-          transferencias internacionales, y actualiza esta información si corresponde.
+          <strong>Proveedores:</strong> Formspree procesa los envíos del formulario, Vercel aloja el sitio y presta
+          Vercel Web Analytics, y Google Analytics procesa datos de analítica si se acepta su uso.
+          Revisa sus condiciones, acuerdos de tratamiento, plazos de conservación, ubicaciones de tratamiento y
+          posibles transferencias internacionales, y actualiza esta información si corresponde.
         </p>
         <p class="mt-2">
           <strong>Derechos:</strong> puedes solicitar acceso, rectificación, supresión, oposición, limitación del

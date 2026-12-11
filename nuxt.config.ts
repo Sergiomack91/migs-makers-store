@@ -1,6 +1,7 @@
 export default defineNuxtConfig({
   modules: [
-    '@nuxtjs/tailwindcss'
+    '@nuxtjs/tailwindcss',
+    '@vercel/analytics'
   ],
   runtimeConfig: {
     public: {
@@ -14,7 +15,8 @@ export default defineNuxtConfig({
       emailAddress: '',
       formspreeFormId: '',
       siteUrl: '',
-      googleSiteVerification: ''
+      googleSiteVerification: '',
+      gaMeasurementId: 'G-S1HTFCWCX6'
     }
   },
   app: {

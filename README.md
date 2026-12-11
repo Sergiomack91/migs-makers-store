@@ -48,11 +48,18 @@ NUXT_PUBLIC_EMAIL_ADDRESS=hola@tudominio.es
 NUXT_PUBLIC_FORMSPREE_FORM_ID=tu_id_de_formulario
 NUXT_PUBLIC_SITE_URL=https://tudominio.es
 NUXT_PUBLIC_GOOGLE_SITE_VERIFICATION=
+NUXT_PUBLIC_GA_MEASUREMENT_ID=G-S1HTFCWCX6
 ```
 
 Para el formulario, crea uno en Formspree, configura allí el email receptor y copia el identificador del formulario en `NUXT_PUBLIC_FORMSPREE_FORM_ID` (el valor que aparece después de `/f/` en su endpoint). Activa también las opciones de filtrado anti-spam disponibles en tu panel de Formspree; el formulario incluye un campo trampa adicional.
 
 En Vercel, añade las variables en **Project Settings → Environment Variables** y selecciona los entornos correspondientes (Production, Preview y/o Development). Usa URLs completas para las redes sociales y el número de WhatsApp con prefijo internacional, solo dígitos. Las variables `NUXT_PUBLIC_*` se incluyen en el sitio y son visibles para los visitantes; no pongas secretos en ellas. Tras cambiar variables en Vercel, vuelve a desplegar el proyecto. En local, completa los valores en `.env` y reinicia el servidor. Si una variable está vacía, la acción correspondiente no se mostrará.
+
+## Analítica
+
+Activa **Web Analytics** en el panel del proyecto de Vercel (**Analytics → Enable**) para que `@vercel/analytics` empiece a registrar visitas tras el despliegue. Google Analytics 4 se integra directamente con el ID de medición `G-S1HTFCWCX6` que aparece en `nuxt.config.ts`; si necesitas cambiarlo por entorno, usa `NUXT_PUBLIC_GA_MEASUREMENT_ID`.
+
+El banner no carga Google Analytics hasta que la persona visitante lo acepta; si lo rechaza o no responde, no se inicia. Las visitas y cambios de página se registran después del consentimiento. La elección se conserva 180 días y se puede cambiar en **Política de cookies → Configurar cookies analíticas**. Vercel Analytics funciona por separado y proporciona estadísticas agregadas sin cookies de terceros; revisa y completa la política de cookies y privacidad para los servicios y configuración reales antes de publicar. Tras activar Web Analytics en Vercel, vuelve a desplegar el proyecto.
 
 Configura `NUXT_PUBLIC_SITE_URL` con la URL pública principal del sitio (por ejemplo, `https://tudominio.es`, sin barra final). Se usa para las URL canónicas y las etiquetas Open Graph/Twitter de las vistas previas al compartir. El favicon se sirve desde `public/favicon.ico`.
 

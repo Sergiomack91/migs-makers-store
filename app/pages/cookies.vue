@@ -1,4 +1,8 @@
 <!-- app/pages/cookies.vue -->
+<script setup lang="ts">
+const { openConsentSettings } = useAnalyticsConsent()
+</script>
+
 <template>
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 lg:py-20 text-migs-text">
     <div class="mb-8 rounded-md border border-migs-border bg-white p-4 text-sm leading-relaxed" role="status">
@@ -21,11 +25,20 @@
       <div>
         <h2 class="text-lg font-medium text-migs-logo mb-3">2. Estado actual y revisión pendiente</h2>
         <p>
-          Según la información facilitada para este borrador, actualmente no se utiliza analítica ni cookies no
-          esenciales. La web utiliza Formspree para gestionar los envíos del formulario y Vercel para alojar el sitio.
-          Hay que comprobar en la versión publicada si estas integraciones u otros servicios usan cookies o tecnologías
-          similares, y actualizar esta política con sus finalidades, duración y proveedores antes de publicar.
+          El sitio incorpora Vercel Web Analytics para obtener estadísticas agregadas. Google Analytics 4,
+          solo se carga después de aceptar; la elección se guarda en este navegador durante 180 días. Si se rechaza o
+          no se acepta, Google Analytics no se carga.
+          La web también utiliza Formspree para gestionar los envíos del formulario y Vercel para alojar el sitio.
+          Antes de publicar, hay que revisar las cookies y tecnologías realmente utilizadas, sus finalidades,
+          duración, proveedores y transferencias, y completar la información legal aplicable.
         </p>
+        <button
+          type="button"
+          class="mt-4 rounded-lg border border-migs-border px-4 py-2 font-semibold text-migs-logo transition-colors hover:bg-migs-bg"
+          @click="openConsentSettings"
+        >
+          Configurar cookies analíticas
+        </button>
       </div>
 
       <div>

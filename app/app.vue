@@ -20,6 +20,7 @@
     </a>
 
     <SiteFooter />
+    <CookieConsentBanner />
   </div>
 </template>
 
