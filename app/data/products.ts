@@ -264,6 +264,27 @@ Medidas:
     modelDefaultColor: '#F2E8D0',
   },
   {
+    id: 35,
+    slug: 'jarron-moderno-japandi',
+    name: 'Jarrón moderno estilo Japandi',
+    priceNote: 'Precio a consultar según tamaño.',
+    category: 'Hogar',
+    material: 'PLA',
+    description: `Elegante jarrón moderno de estilo japonés y escandinavo (Japandi) en un cálido tono arena natural que aportará serenidad, armonía y un toque sofisticado a tu hogar. Ideal para decorar una mesa de centro, una estantería o el recibidor, o para sorprender con un regalo minimalista y atemporal.
+
+Su cuidado diseño combina una base lisa con un cuerpo y cuello de finas líneas verticales acanaladas que crean un sutil juego de luces y texturas. Una pieza versátil y equilibrada, perfecta para lucir con flores secas, ramas decorativas o simplemente por sí sola como elemento escultórico en cualquier estancia.
+
+Medidas:
+- Jarrón grande: 22 cm de alto × 14 cm de ancho
+- Jarrón pequeño: 16 cm de alto × 12 cm de ancho`,
+    sizes: [
+      'Jarrón grande: 22 cm de alto × 14 cm de ancho',
+      'Jarrón pequeño: 16 cm de alto × 12 cm de ancho',
+    ],
+    image: '/images/productos/hogar/jarron_MIGS3D.png',
+    imageFit: 'contain',
+  },
+  {
     id: 11,
     slug: 'recipientes-hexagonales-magneticos',
     name: 'Recipientes hexagonales magnéticos',
