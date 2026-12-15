@@ -258,8 +258,7 @@ async function submitContactForm() {
                   :src="product.image"
                   :alt="product.name"
                   loading="lazy"
-                  class="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                  object-cover
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 >
               </div>
               <div class="mt-4 min-h-[4.5rem]">
@@ -295,8 +294,7 @@ async function submitContactForm() {
                   :src="product.image"
                   :alt="product.name"
                   loading="lazy"
-                  class="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                  object-cover
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 >
                 <div v-else class="flex flex-col items-center gap-3 text-center text-migs-text">
                   <svg class="h-14 w-14 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">
@@ -433,8 +431,7 @@ async function submitContactForm() {
                       :src="product.image"
                       :alt="product.name"
                       loading="lazy"
-                      class="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                      object-cover
+                      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     >
                     <div v-else class="flex flex-col items-center gap-3 text-center text-migs-text">
                       <svg class="h-14 w-14 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">
@@ -492,8 +489,7 @@ async function submitContactForm() {
                       :src="product.image"
                       :alt="product.name"
                       loading="lazy"
-                      class="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                      object-cover
+                      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     >
                     <div v-else class="flex flex-col items-center gap-3 text-center text-migs-text">
                       <svg class="h-14 w-14 opacity-60" viewBox="0 0 48 48" fill="none" aria-hidden="true">

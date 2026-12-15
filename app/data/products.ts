@@ -668,10 +668,10 @@ Medidas:
 - Reyes Magos (3 figuras): 12 cm de alto cada una
 - Buey: 8,7 × 3,5 × 7 cm
 - Mula: 6,5 × 2,7 × 7 cm`,
-    image: '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
+    image: '/images/productos/navidad/belen-completo-decorado.jpg',
     images: [
-      '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
       '/images/productos/navidad/belen-completo-decorado.jpg',
+      '/images/productos/navidad/belen-completo-tonos-naturales.jpg',
     ],
     imageFit: 'contain',
   },

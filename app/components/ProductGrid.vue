@@ -77,8 +77,7 @@ const { instagramUrl, whatsappUrl } = useStorefrontContact()
                   draggable="false"
                   @contextmenu.prevent
                   @dragstart.prevent
-                  class="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                  object-cover
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 >
                 <span class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-xs font-medium text-migs-logo backdrop-blur">
                   {{ product.category }}
