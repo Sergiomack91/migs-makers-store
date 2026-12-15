@@ -2,7 +2,7 @@ type AnalyticsConsentChoice = 'unset' | 'accepted' | 'rejected'
 
 declare global {
   interface Window {
-    dataLayer?: unknown[][]
+    dataLayer?: unknown[]
     gtag?: (...args: unknown[]) => void
   }
 }
@@ -27,7 +27,9 @@ export function useAnalyticsConsent() {
 
     const dataLayer = window.dataLayer || []
     window.dataLayer = dataLayer
-    const gtag = (...args: unknown[]) => dataLayer.push(args)
+    function gtag() {
+      dataLayer.push(arguments)
+    }
     window.gtag = gtag
     gtag('js', new Date())
     gtag('config', measurementId, { send_page_view: false })
