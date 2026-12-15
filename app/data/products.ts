@@ -267,7 +267,10 @@ Medidas:
     id: 35,
     slug: 'jarron-moderno-japandi',
     name: 'Jarrón moderno estilo Japandi',
-    priceNote: 'Precio a consultar según tamaño.',
+    priceOptions: [
+      { label: 'Jarrón grande: 22 cm de alto × 14 cm de ancho', price: 20 },
+      { label: 'Jarrón pequeño: 16 cm de alto × 12 cm de ancho', price: 12 },
+    ],
     category: 'Hogar',
     material: 'PLA',
     description: `Elegante jarrón moderno de estilo japonés y escandinavo (Japandi) en un cálido tono arena natural que aportará serenidad, armonía y un toque sofisticado a tu hogar. Ideal para decorar una mesa de centro, una estantería o el recibidor, o para sorprender con un regalo minimalista y atemporal.
