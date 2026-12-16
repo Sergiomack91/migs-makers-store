@@ -157,6 +157,34 @@ Diseñamos la figura a partir de tus indicaciones y referencias, cuidando detall
     image: '/images/productos/hogar/RENO_MARRON_17_CM.png',
   },
   {
+    id: 41,
+    slug: 'gato-navideno',
+    name: 'Gato navideño de 11 cm',
+    price: 7,
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Figura decorativa de un simpático gato negro con gorro de Papá Noel y jersey rojo. Ideal para dar un toque navideño a tu hogar o para regalar.
+
+Medidas: 11 cm de alto.`,
+    image: '/images/productos/navidad/gato-navideno.png',
+    images: [
+      '/images/productos/navidad/gato-navideno.png',
+      '/images/productos/navidad/gato-navideno-detalle.png',
+    ],
+  },
+  {
+    id: 42,
+    slug: 'adorno-navideno-personalizado',
+    name: 'Adorno navideño personalizado',
+    price: 4,
+    category: 'Navidad',
+    material: 'PLA',
+    description: `Adorno navideño personalizado con nombre, diseñado para colgar en el árbol y darle un toque único a la decoración. La imagen muestra un ejemplo; puedes personalizar el nombre.
+
+Medidas: 8,6 × 10 × 10,8 cm.`,
+    image: '/images/productos/navidad/adorno-navideno-personalizado.png',
+  },
+  {
     id: 4,
     slug: 'casa-thunder-road-vendetta',
     name: 'Casa para Thunder Road: Vendetta',
