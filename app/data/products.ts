@@ -508,7 +508,7 @@ Medidas:
   {
     id: 17,
     slug: 'letras-personalizadas-para-chicas',
-    name: 'Letras personalizadas para chicas',
+    name: 'Letra personalizada con nombre: Dafne',
     priceOptions: [
       { label: 'Sin minifigura', price: 25 },
       { label: 'Con minifigura incorporada', price: 29 },
@@ -516,33 +516,128 @@ Medidas:
     category: 'Letras personalizadas',
     isPopular: true,
     material: 'PLA',
-    description: `Encantadoras letras con nombre personalizadas con un diseño dulce y lleno de color, ideales para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños, nacimientos o cualquier ocasión.
+    description: `Letra personalizada con el nombre Dafne, ideal para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños, nacimientos o cualquier ocasión.
 
-Este diseño para chicas combina tonos rosas y blancos con detalles decorativos como ositos, globos, nubes y estrellas. Puedes personalizar la inicial, el nombre y los colores para crear una pieza única y hecha con mucho mimo.
+El diseño combina una inicial rosa con el nombre en blanco y detalles decorativos de osito, globo, nubes y estrellas. Puedes personalizar la inicial, el nombre y los colores para crear una pieza única y hecha con mucho mimo.
 
 Medidas:
 - Letra grande: 20 × 20 × 2,5 cm
 - Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
-    image: '/images/productos/personalizados/letras-personalizadas-dafne.png',
+    image: '/images/productos/personalizados/letras-personalizadas-dafne-estrella.png',
   },
   {
     id: 34,
     slug: 'letras-personalizadas-para-chicos',
-    name: 'Letras personalizadas para chicos',
+    name: 'Letra personalizada con nombre: Aizen',
     priceOptions: [
       { label: 'Sin minifigura', price: 25 },
       { label: 'Con minifigura incorporada', price: 29 },
     ],
     category: 'Letras personalizadas',
     material: 'PLA',
-    description: `Originales letras con nombre personalizadas con un diseño inspirado en el anime, ideales para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños o cualquier ocasión.
+    description: `Letra personalizada con el nombre Aizen, ideal para decorar habitaciones infantiles, escritorios o estanterías, y para sorprender con un regalo especial en cumpleaños o cualquier ocasión.
 
-Este diseño para chicos combina tonos azules con detalles temáticos y una figura decorativa. Puedes personalizar la inicial, el nombre, los colores y la temática para crear una pieza única a tu gusto.
+El diseño combina una inicial azul con detalles de inspiración anime y una figura decorativa. Puedes personalizar la inicial, el nombre, los colores y la temática para crear una pieza única a tu gusto.
 
 Medidas:
 - Letra grande: 20 × 20 × 2,5 cm
 - Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
-    image: '/images/productos/personalizados/letras-personalizadas-anime.png',
+    image: '/images/productos/personalizados/letras-personalizadas-aizen.png',
+  },
+  {
+    id: 36,
+    slug: 'letras-personalizadas-alex',
+    name: 'Letra personalizada con nombre: Alex',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Letra personalizada con el nombre Alex, ideal para decorar una habitación infantil o sorprender con un regalo hecho a medida.
+
+El diseño combina una inicial azul con el nombre en blanco y detalles deportivos de fútbol y baloncesto. Puedes personalizar la inicial, el nombre y los colores.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-alex.png',
+  },
+  {
+    id: 37,
+    slug: 'letras-personalizadas-daniela',
+    name: 'Letra personalizada con nombre: Daniela',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Letra personalizada con el nombre Daniela, ideal para decorar una habitación infantil o sorprender con un regalo hecho a medida.
+
+El diseño combina una inicial azul con el nombre en naranja y detalles amarillos de inspiración anime. Puedes personalizar la inicial, el nombre, los colores y la temática.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-daniela.png',
+  },
+  {
+    id: 38,
+    slug: 'letras-personalizadas-david',
+    name: 'Letra personalizada con nombre: David',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Letra personalizada con el nombre David, ideal para decorar una habitación infantil o sorprender con un regalo hecho a medida.
+
+El diseño combina una inicial azul claro con el nombre en blanco y motivos de rayos, estrellas y figuras geométricas. Puedes personalizar la inicial, el nombre y los colores.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-david.png',
+  },
+  {
+    id: 39,
+    slug: 'letras-personalizadas-giulia',
+    name: 'Letra personalizada con nombre: Giulia',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Letra personalizada con el nombre Giulia, ideal para decorar una habitación infantil o sorprender con un regalo hecho a medida.
+
+El diseño combina una inicial violeta con el nombre en blanco y detalles dulces de globos, estrellas y golosinas. Puedes personalizar la inicial, el nombre y los colores.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-giulia.png',
+  },
+  {
+    id: 40,
+    slug: 'letras-personalizadas-iker',
+    name: 'Letra personalizada con nombre: Iker',
+    priceOptions: [
+      { label: 'Sin minifigura', price: 25 },
+      { label: 'Con minifigura incorporada', price: 29 },
+    ],
+    category: 'Letras personalizadas',
+    material: 'PLA',
+    description: `Letra personalizada con el nombre Iker, ideal para decorar una habitación infantil o sorprender con un regalo hecho a medida.
+
+El diseño combina una inicial azul con el nombre en blanco y detalles de nubes, estrellas, un globo y un balón de fútbol. Puedes personalizar la inicial, el nombre y los colores.
+
+Medidas:
+- Letra grande: 20 × 20 × 2,5 cm
+- Nombre completo: 25 × 10 × 1,8 cm (largo × alto × ancho)`,
+    image: '/images/productos/personalizados/letras-personalizadas-iker.png',
   },
   {
     id: 18,
