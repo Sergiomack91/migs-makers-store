@@ -778,6 +778,18 @@ Medidas:
     image: '/images/productos/otros/tarjeta-visita-personalizada.png',
   },
   {
+    id: 44,
+    slug: 'esquina-libros-dr-doom',
+    name: 'Esquina de libros Dr. Doom',
+    price: 20,
+    category: 'Otros',
+    material: 'PLA',
+    description: `Esquina de libros decorativa con una figura de Dr. Doom sentada en su trono, ideal para completar la decoración de una estantería.
+
+Medidas: 16,8 × 8,4 × 5,6 cm.`,
+    image: '/images/productos/otros/esquina-libros-dr-doom.png',
+  },
+  {
     id: 22,
     slug: 'portal-belen-columnas-trenzadas',
     name: 'Portal de belén con columnas trenzadas',
