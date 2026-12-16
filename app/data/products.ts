@@ -32,6 +32,7 @@ export const productColors = [
   { name: 'Rojo Escarlata', hex: '#D84146' },
   { name: 'Terracota', hex: '#B95332' },
   { name: 'Azul marino', hex: '#183A5B' },
+  { name: 'Gris', hex: '#808080' },
   { name: 'Carbón', hex: '#252525' },
 ] as const
 
