@@ -3,6 +3,7 @@ export const productCategories = [
   { id: 'hogar', title: 'Hogar' },
   { id: 'navidad', title: 'Navidad' },
   { id: 'personalizados', title: 'Personalizados' },
+  { id: 'figuras-personalizadas', title: 'Figuras personalizadas' },
   { id: 'juegos-de-mesa', title: 'Juegos de mesa' },
   { id: 'letras-personalizadas', title: 'Letras personalizadas' },
   { id: 'llaveros', title: 'Llaveros' },
@@ -66,12 +67,28 @@ export const products: Product[] = [
       { label: 'Familia de 3 personas (incluye peana conjunta)', price: 130 },
       { label: '2 personas (incluye peana conjunta)', price: 100 },
     ],
-    category: 'Personalizados',
+    category: 'Figuras personalizadas',
     material: 'PLA',
     description: `Originales figuras personalizadas de estilo chibi que aportarán un toque único, entrañable y lleno de personalidad a tu hogar. Ideales para decorar una estantería, un escritorio o para sorprender con un regalo inolvidable en aniversarios, cumpleaños, bodas o cualquier ocasión especial.
 
 Su diseño totalmente a medida permite recrear a parejas, familias e incluso a tus mascotas con un gran nivel de detalle en el peinado, la ropa, las expresiones y el pelaje. Su elegante acabado en color blanco las convierte en una pieza decorativa minimalista perfecta para lucir tal cual, o en el lienzo ideal si te apetece pintarlas y darles tu propio toque de color.`,
     image: '/images/productos/personalizados/figuras-personalizadas-chibi.png',
+  },
+  {
+    id: 43,
+    slug: 'figuras-personalizadas-para-pareja',
+    name: 'Figuras personalizadas para pareja',
+    priceOptions: [
+      { label: 'Familia de 4 personas (incluye peana conjunta)', price: 160 },
+      { label: 'Familia de 3 personas (incluye peana conjunta)', price: 130 },
+      { label: '2 personas (incluye peana conjunta)', price: 100 },
+    ],
+    category: 'Figuras personalizadas',
+    material: 'PLA',
+    description: `Pareja de figuras personalizadas de estilo coleccionable, presentada sobre una peana conjunta. Una idea especial para representar a dos personas y celebrar aniversarios, cumpleaños u otras ocasiones.
+
+Personaliza sus rasgos, peinados y ropa para crear una pieza única. La imagen muestra un ejemplo de diseño.`,
+    image: '/images/productos/personalizados/pareja-figuras-personalizadas.png',
   },
   {
     id: 30,
@@ -131,7 +148,7 @@ Su diseño totalmente a medida te permite elegir el texto, la fecha y la combina
       { label: 'Caja para figura de 6 o 10 cm', price: 10, isAddon: true },
       { label: 'Entrega express (1,5–2 semanas)', price: 20, isAddon: true },
     ],
-    category: 'Personalizados',
+    category: 'Figuras personalizadas',
     isPopular: true,
     material: 'PLA',
     description: `Convierte a una persona, una afición o una profesión en una figura personalizada pintada, creada especialmente para ti. Es una idea original para regalar o para conservar un recuerdo único de alguien especial.
