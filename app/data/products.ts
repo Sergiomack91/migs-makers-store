@@ -61,34 +61,34 @@ export interface Product {
 export const products: Product[] = [
   {
     id: 46,
-    slug: 'broche-cuelgafas-paraguas',
-    name: 'Broche cuelgafas con paraguas',
+    slug: 'broche-cuelgagafas-paraguas',
+    name: 'Broche cuelgagafas con paraguas',
     priceOptions: [
       { label: 'Unidad', price: 8 },
       { label: 'Pack de 4 unidades', price: 30 },
     ],
     category: 'Broches cuelgagafas',
     material: 'PLA',
-    description: `Original broche cuelgafas con forma de paraguas azul, diseñado para sujetar las gafas de forma práctica y divertida. Se coloca sobre la ropa y mantiene las gafas siempre a mano, combinando utilidad y un detalle decorativo llamativo.
+    description: `Original broche cuelgagafas con forma de paraguas azul, diseñado para sujetar las gafas de forma práctica y divertida. Se coloca sobre la ropa y mantiene las gafas siempre a mano, combinando utilidad y un detalle decorativo llamativo.
 
 Ideal para bolsas, jerséis, chaquetas y bolsillos. Está disponible individualmente o en un pack de 4 unidades para tener varios diseños o compartirlos con familia y amigos.`,
-    image: '/images/productos/personalizados/broche-cuelgafas-paraguas.png',
+    image: '/images/productos/personalizados/broche-cuelgagafas-paraguas.png',
     imageFit: 'contain',
   },
   {
     id: 47,
-    slug: 'broche-cuelgafas-corazon-gafas',
-    name: 'Broche cuelgafas corazón',
+    slug: 'broche-cuelgagafas-corazon-gafas',
+    name: 'Broche cuelgagafas corazón',
     priceOptions: [
       { label: 'Unidad', price: 8 },
       { label: 'Pack de 4 unidades', price: 30 },
     ],
     category: 'Broches cuelgagafas',
     material: 'PLA',
-    description: `Elegante broche cuelgafas con corazón decorado y gafas rojas, pensado para sujetar las gafas con estilo sobre la ropa. Es una combinación práctica y divertida, perfecta para llevar las gafas siempre cerca sin perder detalle.
+    description: `Elegante broche cuelgagafas con corazón decorado y gafas rojas, pensado para sujetar las gafas con estilo sobre la ropa. Es una combinación práctica y divertida, perfecta para llevar las gafas siempre cerca sin perder detalle.
 
 Ideal como complemento para el día a día o como regalo original. Disponible individualmente o en un pack de 4 unidades.`,
-    image: '/images/productos/personalizados/broche-cuelgafas-corazon-gafas.jpeg',
+    image: '/images/productos/personalizados/broche-cuelgagafas-corazon-gafas.jpeg',
     imageFit: 'contain',
   },
   {
