@@ -1,6 +1,7 @@
 export const productCategories = [
   { id: 'destacados', title: 'Los más destacados' },
   { id: 'hogar', title: 'Hogar' },
+  { id: 'broches-cuelgagafas', title: 'Broches cuelgagafas' },
   { id: 'navidad', title: 'Navidad' },
   { id: 'personalizados', title: 'Personalizados' },
   { id: 'figuras-personalizadas', title: 'Figuras personalizadas' },
@@ -58,6 +59,51 @@ export interface Product {
 }
 
 export const products: Product[] = [
+  {
+    id: 46,
+    slug: 'broche-cuelgafas-paraguas',
+    name: 'Broche cuelgafas con paraguas',
+    priceOptions: [
+      { label: 'Unidad', price: 8 },
+      { label: 'Pack de 4 unidades', price: 30 },
+    ],
+    category: 'Broches cuelgagafas',
+    material: 'PLA',
+    description: `Original broche cuelgafas con forma de paraguas azul, diseñado para sujetar las gafas de forma práctica y divertida. Se coloca sobre la ropa y mantiene las gafas siempre a mano, combinando utilidad y un detalle decorativo llamativo.
+
+Ideal para bolsas, jerséis, chaquetas y bolsillos. Está disponible individualmente o en un pack de 4 unidades para tener varios diseños o compartirlos con familia y amigos.`,
+    image: '/images/productos/personalizados/broche-cuelgafas-paraguas.png',
+    imageFit: 'contain',
+  },
+  {
+    id: 47,
+    slug: 'broche-cuelgafas-corazon-gafas',
+    name: 'Broche cuelgafas corazón',
+    priceOptions: [
+      { label: 'Unidad', price: 8 },
+      { label: 'Pack de 4 unidades', price: 30 },
+    ],
+    category: 'Broches cuelgagafas',
+    material: 'PLA',
+    description: `Elegante broche cuelgafas con corazón decorado y gafas rojas, pensado para sujetar las gafas con estilo sobre la ropa. Es una combinación práctica y divertida, perfecta para llevar las gafas siempre cerca sin perder detalle.
+
+Ideal como complemento para el día a día o como regalo original. Disponible individualmente o en un pack de 4 unidades.`,
+    image: '/images/productos/personalizados/broche-cuelgafas-corazon-gafas.jpeg',
+    imageFit: 'contain',
+  },
+  {
+    id: 45,
+    slug: 'cartel-personalizado-empresas',
+    name: 'Cartel personalizado para empresas',
+    price: 35,
+    category: 'Personalizados',
+    material: 'PLA',
+    description: `Cartel personalizado para empresas, diseñado a medida con el logo de tu negocio y códigos QR para tus redes sociales. Ideal para destacar tu marca en recepciones, mostradores, escaparates, ferias y eventos.
+
+Personalizamos el diseño con el nombre y los datos de tu empresa. La imagen muestra un ejemplo de un cartel con QR para redes sociales. Incluye una base, varios soportes de impresión y acabados personalizados según el diseño.`,
+    image: '/images/productos/personalizados/cartel-personalizado-empresas.png',
+    imageFit: 'contain',
+  },
   {
     id: 23,
     slug: 'figuras-personalizadas-chibi',
