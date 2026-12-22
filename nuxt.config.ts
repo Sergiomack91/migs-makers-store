@@ -21,11 +21,11 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: 'MIGS Makers | Piezas 3D propias y personalizables',
+      title: 'MIGS 3D | Piezas 3D propias y personalizables',
       meta: [
         {
           name: 'description',
-          content: 'Descubre la colección propia de MIGS Makers: piezas fabricadas en 3D con opciones para personalizar colores, tamaños y detalles.'
+          content: 'Descubre la colección propia de MIGS 3D: piezas fabricadas en 3D con opciones para personalizar colores, tamaños y detalles.'
         },
         { name: 'theme-color', content: '#F7F9FA' }
       ],

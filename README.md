@@ -1,6 +1,6 @@
-# MIGSMakers
+# MIGS 3D
 
-Escaparate web de MIGSMakers para presentar diseños y productos de fabricación digital. La web no procesa compras ni pagos: las consultas de precio, disponibilidad y personalización se realizarán por WhatsApp, email o Instagram.
+Escaparate web de MIGS 3D para presentar diseños y productos de fabricación digital. La web no procesa compras ni pagos: las consultas de precio, disponibilidad y personalización se realizarán por WhatsApp, email o Instagram.
 
 > **Estado del proyecto:** prototipo visual con productos de ejemplo. Los enlaces de contacto se activan al configurar sus direcciones.
 

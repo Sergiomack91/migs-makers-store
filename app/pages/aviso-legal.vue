@@ -7,7 +7,7 @@ const { emailAddress } = useStorefrontContact()
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 lg:py-20 text-migs-text">
     <div class="mb-8 rounded-md border border-migs-border bg-white p-4 text-sm leading-relaxed" role="status">
       <strong class="text-migs-logo">Titular persona física.</strong>
-      MIGS Makers no se presenta como una sociedad mercantil. Antes de publicar, revisa qué datos identificativos y
+      MIGS 3D no se presenta como una sociedad mercantil. Antes de publicar, revisa qué datos identificativos y
       fiscales corresponden a una actividad de venta habitual y completa el domicilio postal. Confirma también la base
       jurídica del tratamiento y las condiciones de Formspree y Vercel.
     </div>
@@ -16,13 +16,13 @@ const { emailAddress } = useStorefrontContact()
     <section class="space-y-8 text-sm leading-relaxed">
       <div>
         <h2 class="text-lg font-medium text-migs-logo mb-3">1. Datos Identificativos</h2>
-        <p>La actividad se realiza por una persona física bajo el nombre comercial MIGS Makers:</p>
+        <p>La actividad se realiza por una persona física bajo el nombre comercial MIGS 3D:</p>
         <ul class="mt-4 space-y-2 border-l border-migs-border pl-4">
           <li><strong>Titular:</strong> Mario Torrado.</li>
           <li><strong>Forma de titularidad:</strong> persona física; no es una sociedad mercantil registrada.</li>
           <li><strong>Identificación fiscal:</strong> pendiente de confirmar qué dato corresponde incluir según la actividad y la normativa aplicable.</li>
           <li><strong>Domicilio:</strong> Alcalá de Henares, Madrid. Falta completar el domicilio postal que corresponda.</li>
-          <li><strong>Nombre comercial:</strong> MIGS Makers.</li>
+          <li><strong>Nombre comercial:</strong> MIGS 3D.</li>
           <li><strong>Actividad:</strong> venta habitual de piezas propias fabricadas mediante impresión 3D.</li>
           <li><strong>Correo de contacto:</strong> el configurado en la web. Verifica que esté activo y que sea adecuado para recibir comunicaciones legales.</li>
         </ul>

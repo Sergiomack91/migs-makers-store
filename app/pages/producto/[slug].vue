@@ -20,12 +20,12 @@ if (!product) {
 const productDescription = `${product.name}. ${product.description}`
 
 useSeoMeta({
-  title: () => `${product.name} | MIGS Makers`,
+  title: () => `${product.name} | MIGS 3D`,
   description: () => productDescription,
-  ogTitle: () => `${product.name} | MIGS Makers`,
+  ogTitle: () => `${product.name} | MIGS 3D`,
   ogDescription: () => productDescription,
   ogType: 'product',
-  twitterTitle: () => `${product.name} | MIGS Makers`,
+  twitterTitle: () => `${product.name} | MIGS 3D`,
   twitterDescription: () => productDescription,
 })
 </script>

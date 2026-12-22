@@ -37,15 +37,15 @@ const pageUrl = computed(() => {
 const shareImageUrl = computed(() => siteUrl ? `${siteUrl}/og-image.png` : undefined)
 
 useSeoMeta({
-  ogTitle: 'MIGS Makers | Piezas 3D propias y personalizables',
+  ogTitle: 'MIGS 3D | Piezas 3D propias y personalizables',
   ogDescription: 'Descubre nuestra colección de piezas propias fabricadas en 3D y consulta las opciones de personalización.',
   ogType: 'website',
-  ogSiteName: 'MIGS Makers',
+  ogSiteName: 'MIGS 3D',
   ogImage: shareImageUrl,
   ogImageWidth: '1200',
   ogImageHeight: '630',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'MIGS Makers | Piezas 3D propias y personalizables',
+  twitterTitle: 'MIGS 3D | Piezas 3D propias y personalizables',
   twitterDescription: 'Descubre nuestra colección de piezas propias fabricadas en 3D y consulta las opciones de personalización.',
   twitterImage: shareImageUrl,
 })
